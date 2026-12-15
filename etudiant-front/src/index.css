@@ -1,0 +1,36 @@
+
+:root {
+  /* Brand colors */
+  --lavender: #CEC9FA;
+  --butter-yellow: #F7DF79;
+  --sky-blue: #BDE6F2;
+  --soft-lilac: #E9E5FA;
+
+  /* Backgrounds */
+  --background: #F5F5F8;
+  --white: #FFFFFF;
+
+  /* Text */
+  --text-primary: #29283A;
+  --text-secondary: #858496;
+
+  /* UI */
+  --border: #EEEFF3;
+  --radius: 18px;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  background: var(--background);
+  color: var(--text-primary);
+}
+
+button, input {
+  font: inherit;
+}

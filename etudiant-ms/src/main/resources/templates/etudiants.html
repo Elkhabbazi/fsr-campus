@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="fr" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>Liste des étudiants</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 40px; background: #f5f6fa; }
+        h1 { color: #2c3e50; }
+        table { border-collapse: collapse; width: 100%; background: #fff; box-shadow: 0 2px 6px rgba(0,0,0,.1); }
+        th, td { padding: 12px 16px; text-align: left; border-bottom: 1px solid #e1e4e8; }
+        th { background: #2c3e50; color: #fff; }
+        tr:hover td { background: #f0f4ff; }
+    </style>
+</head>
+<body>
+<h1>Liste des étudiants</h1>
+<table>
+    <thead>
+    <tr><th>ID</th><th>Nom</th><th>Prénom</th><th>Âge</th></tr>
+    </thead>
+    <tbody>
+    <tr th:each="e : ${etudiants}">
+        <td th:text="${e.idEtudiant}"></td>
+        <td th:text="${e.nom}"></td>
+        <td th:text="${e.prenom}"></td>
+        <td th:text="${e.age}"></td>
+    </tr>
+    </tbody>
+</table>
+</body>
+</html>
